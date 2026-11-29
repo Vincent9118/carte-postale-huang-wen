@@ -605,7 +605,7 @@
     // 每個人的明信片使用自己的資料夾；_1 是正面，_2 是背面。
     const normalizedName = rawName.toLowerCase();
     const displayName = normalizedName.charAt(0).toUpperCase() + normalizedName.slice(1);
-    const encodedName = encodeURIComponent(normalizedName);
+    const encodedName = encodeURIComponent(displayName);
     const personFolder = `${IMAGE_FOLDER}${encodedName}/`;
     const frontPath = `${personFolder}${encodedName}_1.jpg`;
     const backPath = `${personFolder}${encodedName}_2.jpg`;
